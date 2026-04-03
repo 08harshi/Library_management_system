@@ -1,0 +1,5 @@
+/* App.css - kept minimal. Global theme is in index.css */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
